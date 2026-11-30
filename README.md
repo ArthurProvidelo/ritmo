@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icons/icon-512.png" width="112" alt="Ícone do Ritmo">
+<img src="icon-512.png" width="112" alt="Ícone do Ritmo">
 
 # Ritmo
 
@@ -20,14 +20,14 @@
 <div align="center">
 <table>
   <tr>
-    <td align="center"><img src="docs/hoje.png" width="200" alt="Tela Hoje"><br><sub><b>Hoje</b></sub></td>
-    <td align="center"><img src="docs/treino.png" width="200" alt="Treino em andamento"><br><sub><b>Treino + descanso</b></sub></td>
-    <td align="center"><img src="docs/foto.png" width="200" alt="Foto do dia"><br><sub><b>Foto do dia</b></sub></td>
+    <td align="center"><img src="hoje.png" width="200" alt="Tela Hoje"><br><sub><b>Hoje</b></sub></td>
+    <td align="center"><img src="treino.png" width="200" alt="Treino em andamento"><br><sub><b>Treino + descanso</b></sub></td>
+    <td align="center"><img src="foto.png" width="200" alt="Foto do dia"><br><sub><b>Foto do dia</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/calendario.png" width="200" alt="Calendário"><br><sub><b>Calendário</b></sub></td>
-    <td align="center"><img src="docs/evolucao.png" width="200" alt="Evolução"><br><sub><b>Evolução</b></sub></td>
-    <td align="center"><img src="docs/aviso.png" width="200" alt="Aviso de ciclo"><br><sub><b>Aviso de ciclo</b></sub></td>
+    <td align="center"><img src="calendario.png" width="200" alt="Calendário"><br><sub><b>Calendário</b></sub></td>
+    <td align="center"><img src="evolucao.png" width="200" alt="Evolução"><br><sub><b>Evolução</b></sub></td>
+    <td align="center"><img src="aviso.png" width="200" alt="Aviso de ciclo"><br><sub><b>Aviso de ciclo</b></sub></td>
   </tr>
 </table>
 </div>
