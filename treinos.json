@@ -1,0 +1,84 @@
+{
+  "versao": 1,
+  "ciclos": [
+    {
+      "id": 1,
+      "nome": "Readaptação",
+      "inicio": "2026-11-30",
+      "semanas": 4,
+      "readaptacao": true,
+      "dias": {
+        "1": {
+          "titulo": "Inferiores",
+          "subtitulo": "Força e impulsão",
+          "exercicios": [
+            { "id": "salto-caixa", "nome": "Salto na caixa", "series": 4, "reps": "5", "tipo": "salto", "descanso": 150, "carga": false },
+            { "id": "agachamento", "nome": "Agachamento livre", "series": 4, "reps": "6–8", "tipo": "forca", "descanso": 180, "carga": true },
+            { "id": "stiff", "nome": "Stiff (RDL)", "series": 3, "reps": "8", "tipo": "forca", "descanso": 150, "carga": true },
+            { "id": "bulgaro", "nome": "Búlgaro", "series": 3, "reps": "8/perna", "tipo": "acess", "descanso": 90, "carga": true },
+            { "id": "panturrilha-pe", "nome": "Panturrilha em pé", "series": 4, "reps": "12", "tipo": "acess", "descanso": 60, "carga": true },
+            { "id": "prancha", "nome": "Prancha", "series": 3, "reps": "40s", "tipo": "tempo", "descanso": 60, "carga": false }
+          ]
+        },
+        "2": {
+          "titulo": "Empurrar",
+          "subtitulo": "Ombros e tríceps",
+          "exercicios": [
+            { "id": "desenvolvimento", "nome": "Desenvolvimento com halteres", "series": 4, "reps": "8–10", "tipo": "forca", "descanso": 120, "carga": true },
+            { "id": "supino-inclinado", "nome": "Supino inclinado com halteres", "series": 3, "reps": "8–10", "tipo": "forca", "descanso": 120, "carga": true },
+            { "id": "elevacao-lateral", "nome": "Elevação lateral", "series": 4, "reps": "12–15", "tipo": "acess", "descanso": 60, "carga": true, "nota": "Última série em drop-set", "notaFalha": true },
+            { "id": "lateral-cabo", "nome": "Elevação lateral no cabo", "series": 3, "reps": "12/lado", "tipo": "acess", "descanso": 60, "carga": true },
+            { "id": "paralela", "nome": "Paralela", "series": 3, "reps": "8–12", "tipo": "acess", "descanso": 90, "carga": true },
+            { "id": "triceps-corda", "nome": "Tríceps na corda", "series": 3, "reps": "12", "tipo": "acess", "descanso": 60, "carga": true },
+            { "id": "triceps-frances", "nome": "Tríceps francês com halter", "series": 3, "reps": "10–12", "tipo": "acess", "descanso": 60, "carga": true },
+            { "id": "pallof", "nome": "Pallof press", "series": 2, "reps": "10/lado", "tipo": "acess", "descanso": 45, "carga": true }
+          ]
+        },
+        "3": {
+          "titulo": "Condicionamento",
+          "subtitulo": "Agilidade e mobilidade",
+          "exercicios": [
+            { "id": "agilidade", "nome": "Escada de agilidade + deslocamento lateral", "series": 1, "reps": "10 min", "tipo": "cardio", "descanso": 60, "carga": false },
+            { "id": "sprints", "nome": "Sprints de 20 m", "series": 8, "reps": "1 tiro", "tipo": "salto", "descanso": 60, "carga": false },
+            { "id": "mobilidade", "nome": "Mobilidade quadril, tornozelo e ombro", "series": 1, "reps": "10 min", "tipo": "cardio", "descanso": 30, "carga": false },
+            { "id": "anti-rotacao", "nome": "Abdominal anti-rotação", "series": 3, "reps": "10/lado", "tipo": "acess", "descanso": 45, "carga": false }
+          ]
+        },
+        "4": {
+          "titulo": "Pliometria",
+          "subtitulo": "Unilateral, moderado",
+          "exercicios": [
+            { "id": "skater", "nome": "Skater jump", "series": 3, "reps": "6/lado", "tipo": "salto", "descanso": 90, "carga": false },
+            { "id": "step-up", "nome": "Step-up", "series": 3, "reps": "8/perna", "tipo": "acess", "descanso": 90, "carga": true },
+            { "id": "leg-press", "nome": "Leg press", "series": 3, "reps": "10", "tipo": "forca", "descanso": 120, "carga": true },
+            { "id": "flexora", "nome": "Flexora", "series": 3, "reps": "10", "tipo": "acess", "descanso": 75, "carga": true },
+            { "id": "panturrilha-sentado", "nome": "Panturrilha sentado", "series": 3, "reps": "15", "tipo": "acess", "descanso": 60, "carga": true },
+            { "id": "copenhagen", "nome": "Prancha copenhagen", "series": 3, "reps": "20s/lado", "tipo": "tempo", "descanso": 45, "carga": false }
+          ]
+        },
+        "5": {
+          "titulo": "Puxar",
+          "subtitulo": "Ombro posterior e bíceps",
+          "exercicios": [
+            { "id": "barra-fixa", "nome": "Barra fixa", "series": 4, "reps": "até a falha", "repsSemFalha": "6–8", "tipo": "forca", "descanso": 150, "carga": true },
+            { "id": "remada-curvada", "nome": "Remada curvada", "series": 3, "reps": "8", "tipo": "forca", "descanso": 120, "carga": true },
+            { "id": "face-pull", "nome": "Face pull", "series": 3, "reps": "15", "tipo": "acess", "descanso": 60, "carga": true },
+            { "id": "crucifixo-inverso", "nome": "Crucifixo inverso", "series": 3, "reps": "12–15", "tipo": "acess", "descanso": 60, "carga": true },
+            { "id": "rosca-direta", "nome": "Rosca direta com barra", "series": 3, "reps": "8–10", "tipo": "acess", "descanso": 75, "carga": true },
+            { "id": "rosca-inclinada", "nome": "Rosca inclinada com halteres", "series": 3, "reps": "10–12", "tipo": "acess", "descanso": 60, "carga": true },
+            { "id": "rosca-martelo", "nome": "Rosca martelo", "series": 3, "reps": "12", "tipo": "acess", "descanso": 60, "carga": true },
+            { "id": "finalizador", "nome": "Cardio intervalado", "series": 1, "reps": "8 min", "tipo": "cardio", "descanso": 0, "carga": false }
+          ]
+        },
+        "6": { "titulo": "Futevôlei", "subtitulo": "Dia de areia", "futevolei": true, "exercicios": [] },
+        "7": { "titulo": "Futevôlei", "subtitulo": "Dia de areia", "futevolei": true, "exercicios": [] }
+      }
+    }
+  ],
+  "readaptacao": {
+    "1": { "carga": "50–60%", "pct": 0.55, "sobrando": "3–4", "seriesMenos": 1, "metadeSaltos": true, "semFalha": true },
+    "2": { "carga": "60–70%", "pct": 0.65, "sobrando": "2–3", "seriesMenos": 1, "metadeSaltos": true, "semFalha": true },
+    "3": { "carga": "75–85%", "pct": 0.8, "sobrando": "1–2", "seriesMenos": 0, "metadeSaltos": false, "semFalha": true },
+    "4": { "carga": "100%", "pct": 1, "sobrando": "0–1", "seriesMenos": 0, "metadeSaltos": false, "semFalha": false }
+  }
+}

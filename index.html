@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ritmo">
+<meta name="theme-color" content="#000000">
+<title>Ritmo</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="splash" aria-hidden="true">
+  <svg width="110" height="110" viewBox="0 0 120 120" fill="none">
+    <circle cx="60" cy="60" r="48" stroke="#2c2c2e" stroke-width="10"></circle>
+    <circle class="arc" cx="60" cy="60" r="48" stroke="#5ac8fa" stroke-width="10" stroke-linecap="round" transform="rotate(-90 60 60)" pathLength="380" style="stroke-dasharray:285 380;"></circle>
+    <path class="beat" d="M33 60h12l6-18 10 36 7-18h19" stroke="#f5f5f7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="160"></path>
+  </svg>
+  <div class="name"><span style="--i:0">R</span><span style="--i:1">I</span><span style="--i:2">T</span><span style="--i:3">M</span><span style="--i:4">O</span></div>
+</div>
+
+<main id="app"></main>
+
+<nav id="tabs" aria-label="Navegação">
+  <div class="ind"></div>
+  <button data-tab="hoje" aria-label="Hoje">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>Hoje</button>
+  <button data-tab="treino" aria-label="Treino">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"></path></svg>Treino</button>
+  <button data-tab="calendario" aria-label="Calendário">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M4 10h16M9 3v4M15 3v4"></path></svg>Calendário</button>
+  <button data-tab="evolucao" aria-label="Evolução">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 19l5-6 4 3 7-9"></path></svg>Evolução</button>
+</nav>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<canvas id="confetti"></canvas>
+<label id="hapticLabel" class="hidden-input"><input type="checkbox" switch id="hapticSwitch" tabindex="-1"></label>
+<input type="file" accept="image/*" capture="user" id="camInput" class="hidden-input">
+<input type="file" accept="image/*" id="galInput" class="hidden-input">
+<input type="file" accept="application/json,.json" id="importInput" class="hidden-input">
+
+<script src="app.js"></script>
+</body>
+</html>
